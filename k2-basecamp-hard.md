@@ -178,12 +178,7 @@ I ran `id` to check my current user's group memberships and permissions.
 <img width="487" height="57" alt="image" src="https://github.com/user-attachments/assets/05e31f0b-3d87-409a-8c3d-ffeb53f0b60b" />
 
 
-I noticed membership in group `4 (adm)`. After a bit of research, I confirmed this group grants read access to system logs under `/var/log`, so I went and checked that directory out. It didn't turn up much on its own.
-
-To make sure I wasn't missing anything, I ran `linpeas` in the background to automate the rest of the enumeration.
-
-<img width="624" height="403" alt="image" src="https://github.com/user-attachments/assets/10676b61-b936-40a4-8438-db27a685f4b7" />
-
+I noticed membership in group `4 (adm)`. After a bit of research, I confirmed this group grants read access to system logs under `/var/log`, so I went and checked that directory out. 
 
 That surfaced that `james` owned the Flask application source code outright. Since I had full read access to the source, I checked the `admin_site` and `ticket_site` application directories for hardcoded credentials.
 
