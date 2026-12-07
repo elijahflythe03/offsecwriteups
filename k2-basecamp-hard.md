@@ -211,9 +211,6 @@ The relevant log files were compressed as `.gz` archives, so they weren't readab
 
 After decompressing them and re-running my search against the decompressed content, I landed on some useful information.
 
-<img width="624" height="64" alt="image" src="https://github.com/user-attachments/assets/8d308263-9f5d-4352-946f-668fdcdfec12" />
-
-
 That pass still didn't give me anything conclusive, so I reran a word search with `grep` against the wider log path to broaden my coverage.
 
 <img width="624" height="64" alt="image" src="https://github.com/user-attachments/assets/20ed32fa-d8f1-4087-aa8f-e532d701569d" />
